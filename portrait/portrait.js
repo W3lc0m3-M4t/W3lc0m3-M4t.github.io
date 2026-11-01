@@ -1,6 +1,6 @@
 function setup() {
   createCanvas(600, 600);
-  background(210);
+  background(157, 178, 255);
   angleMode(DEGREES);
 }
 
@@ -8,7 +8,8 @@ function setup() {
 function draw() {
   fill(10);
   beginShape(); //hair draw (back) starts
-  vertex(130, 600);
+  vertex(110, 600);
+  vertex(90, 500);
   vertex(130, 400);
   vertex(360, 400);
   vertex(320, 600);
@@ -29,7 +30,7 @@ function draw() {
   vertex(270, 330);
   vertex(150, 470);
   vertex(140, 600);
-  vertex(130, 500);
+  vertex(90, 500);
   vertex(120, 400);
   vertex(130, 300);
   vertex(130, 200);
@@ -62,4 +63,6 @@ function draw() {
   fill(6);
   arc(500, 320, 70, 10, 0, 360); //eyebrow
   arc(400, 320, 80, 12, 0, 360); //other eyebrow
+  line(480, 480, 430, 490); //mouth
+  
 }
